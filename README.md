@@ -5,16 +5,16 @@
 ## 下载安装包
 
 <!-- reteacher:downloads -->
-**当前版本 0.7.17**　按教室电脑的系统类型，选择一行下载即可。无需登录 GitHub。
+**当前版本 0.7.18**　按教室电脑的系统类型，选择一行下载即可。无需登录 GitHub。
 
 | 电脑系统 | 完整安装包 | GitHub 下载较慢时 |
 | --- | --- | --- |
-| Windows 64 位（x64） | **[下载 64 位 ZIP](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/download/v0.7.17/ReTeacher-0.7.17-Windows-x64-Client.zip)** · 约 686 MiB | [官网 64 位](https://reteacher.zqsee.com/updates/ReTeacher-0.7.17-Windows-x64-Client.zip) |
-| Windows 10 32 位（x86） | **[下载 32 位 ZIP](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/download/v0.7.17/ReTeacher-0.7.17-Windows10-x86-Client.zip)** · 约 343 MiB | [官网 32 位](https://reteacher.zqsee.com/updates/ReTeacher-0.7.17-Windows10-x86-Client.zip) |
+| Windows 64 位（x64） | **[下载 64 位 ZIP](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/download/v0.7.18/ReTeacher-0.7.18-Windows-x64-Client.zip)** · 约 686 MiB | [官网 64 位](https://reteacher.zqsee.com/updates/ReTeacher-0.7.18-Windows-x64-Client.zip) |
+| Windows 10 32 位（x86） | **[下载 32 位 ZIP](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/download/v0.7.18/ReTeacher-0.7.18-Windows10-x86-Client.zip)** · 约 343 MiB | [官网 32 位](https://reteacher.zqsee.com/updates/ReTeacher-0.7.18-Windows10-x86-Client.zip) |
 
-**本次更新**　新增本机更新诊断。升级失败时，可把「我的账号」中显示的 10 位诊断码交给管理员，方便排查。官方服务器默认开启更新诊断和语音质量统计，已关闭的设置会保留，两项均可在「我的账号」中单独关闭。
+**本次更新**　课堂助手换上了橙红色的白鸟图标，桌面快捷方式、工作台、登录页和产品说明书使用同一标志。应用名称仍为「课堂助手」，备课、上课和计分的操作方式保持不变。
 
-[查看 0.7.17 版本说明和文件校验值](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/tag/v0.7.17)
+[查看 0.7.18 版本说明和文件校验值](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/tag/v0.7.18)
 <!-- /reteacher:downloads -->
 
 **不知道选哪个？** 按 `Win + I` 打开 Windows 设置，进入「系统 → 关于」，查看「系统类型」中的操作系统位数。部分电脑上该页面叫「系统信息」。

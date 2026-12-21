@@ -7,7 +7,7 @@
 **当前版本 0.7.17**　按教室电脑的系统类型，选择一行下载即可。
 
 | 电脑系统 | 完整安装包 |
-| --- | --- | --- |
+| --- | --- |
 | Windows 64 位（x64） | [官网 64 位](https://reteacher.zqsee.com/updates/ReTeacher-0.7.17-Windows-x64-Client.zip) |
 | Windows 10 32 位（x86） | [官网 32 位](https://reteacher.zqsee.com/updates/ReTeacher-0.7.17-Windows10-x86-Client.zip) |
 
@@ -30,6 +30,6 @@
 3. **课堂互动**　按回车打开互动菜单，试试点名和倒计时。打开「随堂练习」后，先展示题目，再按确认键揭晓答案。
 4. **结束并保存**　在互动菜单选择「下课」，核对班级后选择「确认下课」。检查保存和同步状态，再到「记录」查看本节课。
 
-[查看教师使用指南](GUIDE.md) · [查看版本说明和文件校验值](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/latest)
+[查看教师使用指南](GUIDE.md)
 
 已安装的老师可在课后打开「工作台设置 → 账号与本机数据 → 检查软件更新」。遇到问题请联系学校管理员。

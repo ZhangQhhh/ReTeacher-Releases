@@ -5,16 +5,16 @@
 ## 下载安装包
 
 <!-- reteacher:downloads -->
-**当前版本 0.7.21**　按教室电脑的系统类型，选择一行下载即可。无需登录 GitHub。
+**当前版本 0.7.22**　按教室电脑的系统类型，选择一行下载即可。无需登录 GitHub。
 
 | 电脑系统 | 完整安装包 | GitHub 下载较慢时 |
 | --- | --- | --- |
-| Windows 64 位（x64） | **[下载 64 位 ZIP](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/download/v0.7.21/ReTeacher-0.7.21-Windows-x64-Client.zip)** · 约 687 MiB | [官网 64 位](https://reteacher.zqsee.com/updates/ReTeacher-0.7.21-Windows-x64-Client.zip) |
-| Windows 10 32 位（x86） | **[下载 32 位 ZIP](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/download/v0.7.21/ReTeacher-0.7.21-Windows10-x86-Client.zip)** · 约 344 MiB | [官网 32 位](https://reteacher.zqsee.com/updates/ReTeacher-0.7.21-Windows10-x86-Client.zip) |
+| Windows 64 位（x64） | **[下载 64 位 ZIP](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/download/v0.7.22/ReTeacher-0.7.22-Windows-x64-Client.zip)** · 约 687 MiB | [官网 64 位](https://reteacher.zqsee.com/updates/ReTeacher-0.7.22-Windows-x64-Client.zip) |
+| Windows 10 32 位（x86） | **[下载 32 位 ZIP](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/download/v0.7.22/ReTeacher-0.7.22-Windows10-x86-Client.zip)** · 约 344 MiB | [官网 32 位](https://reteacher.zqsee.com/updates/ReTeacher-0.7.22-Windows10-x86-Client.zip) |
 
-**本次更新**　修复了勾选「这是我的电脑，保持登录」后，后台同步有时会让老师重新登录的问题。使用原 Windows 账户和同一学校服务器，登录仍有效时，更新重启后可继续使用原账号。公共电脑请勿勾选保持登录，使用完毕请退出账号。
+**本次更新**　随堂出题时，可以直接说“出一道一般过去时”。修复了 yesterday 等英语单词和选择题答案编号被误当成学生姓名的问题，减少了“给动词加一个 s”“七点三十分”等教学内容被误判为计分指令的情况。新题未通过检查时，提示会说明拦截的是生成结果。
 
-[查看 0.7.21 版本说明和文件校验值](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/tag/v0.7.21)
+[查看 0.7.22 版本说明和文件校验值](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/tag/v0.7.22)
 <!-- /reteacher:downloads -->
 
 **不知道选哪个？** 按 `Win + I` 打开 Windows 设置，进入「系统 → 关于」，查看「系统类型」中的操作系统位数。部分电脑上该页面叫「系统信息」。

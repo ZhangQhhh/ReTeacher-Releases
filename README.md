@@ -5,16 +5,16 @@
 ## 下载安装包
 
 <!-- reteacher:downloads -->
-**当前版本 0.7.23**　按教室电脑的系统类型，选择一行下载即可。无需登录 GitHub。
+**当前版本 0.7.24**　按教室电脑的系统类型，选择一行下载即可。无需登录 GitHub。
 
 | 电脑系统 | 完整安装包 | GitHub 下载较慢时 |
 | --- | --- | --- |
-| Windows 64 位（x64） | **[下载 64 位 ZIP](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/download/v0.7.23/ReTeacher-0.7.23-Windows-x64-Client.zip)** · 约 687 MiB | [官网 64 位](https://reteacher.zqsee.com/updates/ReTeacher-0.7.23-Windows-x64-Client.zip) |
-| Windows 10 32 位（x86） | **[下载 32 位 ZIP](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/download/v0.7.23/ReTeacher-0.7.23-Windows10-x86-Client.zip)** · 约 344 MiB | [官网 32 位](https://reteacher.zqsee.com/updates/ReTeacher-0.7.23-Windows10-x86-Client.zip) |
+| Windows 64 位（x64） | **[下载 64 位 ZIP](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/download/v0.7.24/ReTeacher-0.7.24-Windows-x64-Client.zip)** · 约 687 MiB | [官网 64 位](https://reteacher.zqsee.com/updates/ReTeacher-0.7.24-Windows-x64-Client.zip) |
+| Windows 10 32 位（x86） | **[下载 32 位 ZIP](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/download/v0.7.24/ReTeacher-0.7.24-Windows10-x86-Client.zip)** · 约 344 MiB | [官网 32 位](https://reteacher.zqsee.com/updates/ReTeacher-0.7.24-Windows10-x86-Client.zip) |
 
-**本次更新**　随堂出题支持“帮我出一道一般过去时”“来两道一般过去时”等说法。减少了“陈述句”“夏天”等教学用词与学生姓名重合时的误拦截，改进了钟点、分数和加减法的英语出题。练习一般疑问句时，更准确地检查空格所在的句子。
+**本次更新**　教师工作台新增深色模式、主题色和低配模式。随堂练习支持连续出题、标记重点和同班续讲。PPT 授课可在本次授权后按放映页文字出题，调用模型可能消耗额度。计分后可快捷撤销。课后报告可查看发言参与、讲题进度和复习建议。重点和答题判断保存在本机。
 
-[查看 0.7.23 版本说明和文件校验值](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/tag/v0.7.23)
+[查看 0.7.24 版本说明和文件校验值](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/tag/v0.7.24)
 <!-- /reteacher:downloads -->
 
 **不知道选哪个？** 按 `Win + I` 打开 Windows 设置，进入「系统 → 关于」，查看「系统类型」中的操作系统位数。部分电脑上该页面叫「系统信息」。

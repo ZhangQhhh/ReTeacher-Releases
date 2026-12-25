@@ -5,16 +5,16 @@
 ## 下载安装包
 
 <!-- reteacher:downloads -->
-**当前版本 0.7.25**　按教室电脑的系统类型，选择一行下载即可。无需登录 GitHub。
+**当前版本 0.7.26**　按教室电脑的系统类型，选择一行下载即可。无需登录 GitHub。
 
 | 电脑系统 | 完整安装包 | GitHub 下载较慢时 |
 | --- | --- | --- |
-| Windows 64 位（x64） | **[下载 64 位 ZIP](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/download/v0.7.25/ReTeacher-0.7.25-Windows-x64-Client.zip)** · 约 758 MiB | [官网 64 位](https://reteacher.zqsee.com/updates/ReTeacher-0.7.25-Windows-x64-Client.zip) |
-| Windows 10 32 位（x86） | **[下载 32 位 ZIP](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/download/v0.7.25/ReTeacher-0.7.25-Windows10-x86-Client.zip)** · 约 395 MiB | [官网 32 位](https://reteacher.zqsee.com/updates/ReTeacher-0.7.25-Windows10-x86-Client.zip) |
+| Windows 64 位（x64） | **[下载 64 位 ZIP](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/download/v0.7.26/ReTeacher-0.7.26-Windows-x64-Client.zip)** · 约 758 MiB | [官网 64 位](https://reteacher.zqsee.com/updates/ReTeacher-0.7.26-Windows-x64-Client.zip) |
+| Windows 10 32 位（x86） | **[下载 32 位 ZIP](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/download/v0.7.26/ReTeacher-0.7.26-Windows10-x86-Client.zip)** · 约 395 MiB | [官网 32 位](https://reteacher.zqsee.com/updates/ReTeacher-0.7.26-Windows10-x86-Client.zip) |
 
-**本次更新**　新版安装向导支持一键安装，也可更改安装位置。更新时保留原目录和课堂记录，减少程序刚退出时因文件占用导致的升级失败。教师工作台优化导航切换、侧边面板和深色显示，统一手机遥控器、学生端与 PPT 授课工具的界面样式。
+**本次更新**　修复上次更新中断后，反复提示“安装程序未能接手更新”的问题。请点「重新检查」，确认最新版本为 0.7.26 再更新。无需卸载或手动清理文件。更新时会保留原有课堂记录和上次未完成的暂存文件。
 
-[查看 0.7.25 版本说明和文件校验值](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/tag/v0.7.25)
+[查看 0.7.26 版本说明和文件校验值](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/tag/v0.7.26)
 <!-- /reteacher:downloads -->
 
 **不知道选哪个？** 按 `Win + I` 打开 Windows 设置，进入「系统 → 关于」，查看「系统类型」中的操作系统位数。部分电脑上该页面叫「系统信息」。

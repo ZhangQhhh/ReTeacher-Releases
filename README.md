@@ -5,16 +5,16 @@
 ## 下载安装包
 
 <!-- reteacher:downloads -->
-**当前版本 0.7.27**　按教室电脑的系统类型，选择一行下载即可。无需登录 GitHub。
+**当前版本 0.7.28**　按教室电脑的系统类型，选择一行下载即可。无需登录 GitHub。
 
 | 电脑系统 | 完整安装包 | GitHub 下载较慢时 |
 | --- | --- | --- |
-| Windows 64 位（x64） | **[下载 64 位 ZIP](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/download/v0.7.27/ReTeacher-0.7.27-Windows-x64-Client.zip)** · 约 758 MiB | [官网 64 位](https://reteacher.zqsee.com/updates/ReTeacher-0.7.27-Windows-x64-Client.zip) |
-| Windows 10 32 位（x86） | **[下载 32 位 ZIP](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/download/v0.7.27/ReTeacher-0.7.27-Windows10-x86-Client.zip)** · 约 395 MiB | [官网 32 位](https://reteacher.zqsee.com/updates/ReTeacher-0.7.27-Windows10-x86-Client.zip) |
+| Windows 64 位（x64） | **[下载 64 位 ZIP](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/download/v0.7.28/ReTeacher-0.7.28-Windows-x64-Client.zip)** · 约 758 MiB | [官网 64 位](https://reteacher.zqsee.com/updates/ReTeacher-0.7.28-Windows-x64-Client.zip) |
+| Windows 10 32 位（x86） | **[下载 32 位 ZIP](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/download/v0.7.28/ReTeacher-0.7.28-Windows10-x86-Client.zip)** · 约 395 MiB | [官网 32 位](https://reteacher.zqsee.com/updates/ReTeacher-0.7.28-Windows10-x86-Client.zip) |
 
-**本次更新**　两组上课时，课堂工作台、手机遥控器和 PPT 计分牌都能直接给左右组加分或减分。连接支持的实体遥控器后，可在「课堂互动」开启「遥控器四键计分」，按一次就能计分。谷歌遥控器启用该模式时，音量加减键暂用于计分，点「恢复原键位」即可恢复调音。
+**本次更新**　谷歌 Chromecast 遥控器支持自定义双组计分的四个按键。普通快捷键和四键方案分别保存，可单独改用侧键，也能保留系统音量。暂停、下课或断开遥控器后恢复调音。
 
-[查看 0.7.27 版本说明和文件校验值](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/tag/v0.7.27)
+[查看 0.7.28 版本说明和文件校验值](https://github.com/ZhangQhhh/ReTeacher-Releases/releases/tag/v0.7.28)
 <!-- /reteacher:downloads -->
 
 **不知道选哪个？** 按 `Win + I` 打开 Windows 设置，进入「系统 → 关于」，查看「系统类型」中的操作系统位数。部分电脑上该页面叫「系统信息」。
